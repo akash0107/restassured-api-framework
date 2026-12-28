@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- Classes run in parallel; every test makes its own data, so none depend on another. -->
+<suite name="Petstore API" parallel="classes" thread-count="4">
+    <test name="All API tests">
+        <packages>
+            <package name="com.akashdebnath.api.tests.*"/>
+        </packages>
+    </test>
+</suite>
